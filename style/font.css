@@ -1,0 +1,88 @@
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat/Montserrat-Regular.ttf');
+    font-weight: 400;
+}
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../fonts/Montserrat/Montserrat-Bold.ttf');
+    font-weight: 700;
+}
+@font-face {
+    font-family: 'FontAwesome';
+    src: url('../fonts/webfonts/fa-light-300.woff2');
+    font-weight: 300;
+}
+@font-face {
+    font-family: 'FontAwesome';
+    src: url('../fonts/webfonts/fa-brands-400.woff2');
+    font-weight: 400;
+}
+.fa-light {
+    font-family: 'FontAwesome';
+    font-weight: 300;
+}
+.header__icon::before {
+    content: '\f004';
+    font-style: normal;
+    font-size: 18px;
+    color: #323232;
+}
+.header__icon2::before {
+    content: '\f004';
+    font-style: normal;
+    font-size: 22px;
+    color: #323232;
+}
+.header__cart::before {
+    content: '\f07a';
+    font-style: normal;
+    font-size: 18px;
+    color: #323232;
+}
+.header__cart2::before {
+    content: '\f07a';
+    font-style: normal;
+    font-size: 22px;
+    color: #323232;
+}
+.header__user::before {
+    content: '\f007';
+    font-style: normal;
+    font-size: 18px;
+    color: #323232;
+}
+.header__search::before {
+    content: '\f002';
+    font-style: normal;
+    font-size: 18px;
+    color: #323232;
+}
+.news__icon::before {
+    content: '\f017';
+    font-style: normal;
+    font-size: 16px;
+    color: white;
+}
+.fa-brands {
+    font-family: 'FontAwesome';
+    font-weight: 400;
+}
+.facebook::before {
+    content: '\f082';
+    font-style: normal;
+    font-size: 48px;
+    color: #F1F1F1;
+}
+.instagram::before {
+    content: '\e055';
+    font-style: normal;
+    font-size: 48px;
+    color: #F1F1F1;
+}
+.twitter::before{
+    content: '\f081';
+    font-style: normal;
+    font-size: 48px;
+    color: #F1F1F1;
+}
